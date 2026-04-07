@@ -287,15 +287,6 @@ export class PlistWriter {
     return this;
   }
 
-  writeConfig(config: PlistObject): this {
-    for (const [key, value] of Object.entries(config)) {
-      if (!hasSerializableContent(value)) continue;
-      this.key(key);
-      this.writeValue(value);
-    }
-    return this;
-  }
-
   toString(): string {
     return this.lines.join("\n");
   }

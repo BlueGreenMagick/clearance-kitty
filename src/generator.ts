@@ -17,9 +17,7 @@ export function generatePlist(config: ClearanceKitConfig): string {
           payloadContent.key("uk.craigbass.clearancekit").dict((ckDict) => {
             ckDict.key("Forced").array((forced) => {
               forced.dict((forcedItem) => {
-                forcedItem.key("mcx_preference_settings").dict((prefs) => {
-                  prefs.writeConfig(settings as PlistObject);
-                });
+                forcedItem.key("mcx_preference_settings").writeValue(settings as PlistObject);
               });
             });
           });
