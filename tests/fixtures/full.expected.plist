@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>PayloadContent</key>
+			<dict>
+				<key>uk.craigbass.clearancekit</key>
+				<dict>
+					<key>Forced</key>
+					<array>
+						<dict>
+							<key>mcx_preference_settings</key>
+							<dict>
+								<key>FAAPolicy</key>
+								<array>
+									<dict>
+										<key>ID</key>
+										<string>8fbdfb70-eda8-8ba4-873f-836a1aabb570</string>
+										<key>ProtectedPathPrefix</key>
+										<string>/Users/*/Library/Application Support/Google</string>
+										<key>AllowedSignatures</key>
+										<array>
+											<string>EQHXZ8M8AV:com.google.Chrome.helper</string>
+											<string>EQHXZ8M8AV:com.google.Chrome</string>
+										</array>
+										<key>AllowedAncestorSignatures</key>
+										<array>
+											<string>EQHXZ8M8AV:com.google.GoogleUpdater</string>
+										</array>
+									</dict>
+									<dict>
+										<key>ID</key>
+										<string>7b002312-587c-8ffd-a865-40663e518956</string>
+										<key>ProtectedPathPrefix</key>
+										<string>/opt/ur-mum</string>
+										<key>AllowedSignatures</key>
+										<array>
+											<string>37KMK6XFTT:*</string>
+										</array>
+									</dict>
+								</array>
+								<key>AppProtections</key>
+								<array>
+									<dict>
+										<key>ID</key>
+										<string>cf28fc5e-2b16-8bcf-84e5-2ae168a60afe</string>
+										<key>AppName</key>
+										<string>Example App</string>
+										<key>BundleID</key>
+										<string>com.example.app</string>
+										<key>RuleIDs</key>
+										<array>
+											<string>7b002312-587c-8ffd-a865-40663e518956</string>
+										</array>
+									</dict>
+								</array>
+								<key>JailRules</key>
+								<array>
+									<dict>
+										<key>ID</key>
+										<string>c9c9cb15-65f9-82b1-88f9-8970c7444556</string>
+										<key>Name</key>
+										<string>Example Jailed Tool</string>
+										<key>JailedSignature</key>
+										<string>ABCDE12345:com.example.tool</string>
+										<key>AllowedPathPrefixes</key>
+										<array>
+											<string>/tmp/**</string>
+											<string>/var/log/example/**</string>
+										</array>
+									</dict>
+								</array>
+								<key>GlobalAllowlist</key>
+								<array>
+									<dict>
+										<key>ID</key>
+										<string>a888cfb6-5365-86b0-96f8-214f405f9a02</string>
+										<key>SigningID</key>
+										<string>com.eset.oaeventd</string>
+										<key>TeamID</key>
+										<string>P8DQRXPVLP</string>
+									</dict>
+								</array>
+							</dict>
+						</dict>
+					</array>
+				</dict>
+			</dict>
+			<key>PayloadDisplayName</key>
+			<string>clearancekit Policy</string>
+			<key>PayloadIdentifier</key>
+			<string>uk.craigbass.clearancekit.managed-policy.preferences</string>
+			<key>PayloadType</key>
+			<string>com.apple.ManagedClient.preferences</string>
+			<key>PayloadUUID</key>
+			<string>00000000-0000-0000-0000-000000000000</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+		</dict>
+	</array>
+	<key>PayloadDescription</key>
+	<string>Test ClearanceKit policy</string>
+	<key>PayloadDisplayName</key>
+	<string>Test ClearanceKit Managed Policy</string>
+	<key>PayloadIdentifier</key>
+	<string>uk.craigbass.clearancekit.managed-policy</string>
+	<key>PayloadOrganization</key>
+	<string>Test Org</string>
+	<key>PayloadScope</key>
+	<string>System</string>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>00000000-0000-0000-0000-000000000000</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+</dict>
+</plist>
