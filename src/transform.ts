@@ -64,7 +64,7 @@ export function transformConfig(config: ClearanceKitConfig): RawClearanceKitConf
   for (const protection of config.appProtections ?? []) {
     const ruleIds: string[] = [];
 
-    for (const rule of protection.files) {
+    for (const rule of protection.fileRules) {
       for (const raw of fileRuleToRawPolicies(rule)) {
         faaPolicyMap.set(raw.ID, raw);
         ruleIds.push(raw.ID);

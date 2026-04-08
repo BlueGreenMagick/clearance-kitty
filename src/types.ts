@@ -24,7 +24,7 @@ export interface AppProtection {
   /** Application bundle identifier, used to look up the app icon. */
   bundleId?: string;
   /** UUIDs of FAAPolicy rules (from `FAAPolicy`) that belong to this protection. */
-  files: FileRule[];
+  fileRules: FileRule[];
 }
 
 /** A process jail rule delivered by MDM. */
