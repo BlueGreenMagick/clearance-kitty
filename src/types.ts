@@ -9,12 +9,12 @@ export interface GenerationOptions {
 /** A file access authorization rule. */
 export interface FileRule {
   paths: string[];
-  signatures: string[];
-  ancestorSignatures: string[];
+  signatures?: string[];
+  ancestorSignatures?: string[];
   // AllowedProcessPaths
-  processPaths: string[];
+  processPaths?: string[];
   // AllowedAncestorProcessPaths
-  ancestorProcessPaths: string[];
+  ancestorProcessPaths?: string[];
 }
 
 /** A named grouping of FAAPolicy rules shown in the clearancekit GUI under "App Protections → Managed". */

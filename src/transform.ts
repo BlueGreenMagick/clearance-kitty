@@ -32,13 +32,13 @@ function fileRuleToRawPolicies(rule: FileRule): RawFAAPolicy[] {
       ProtectedPathPrefix: path,
       AllowedSignatures: rule.signatures,
     };
-    if (rule.ancestorSignatures.length > 0) {
+    if (rule.ancestorSignatures && rule.ancestorSignatures.length > 0) {
       obj.AllowedAncestorSignatures = rule.ancestorSignatures;
     }
-    if (rule.processPaths.length > 0) {
+    if (rule.processPaths && rule.processPaths.length > 0) {
       obj.AllowedProcessPaths = rule.processPaths;
     }
-    if (rule.ancestorProcessPaths.length > 0) {
+    if (rule.ancestorProcessPaths && rule.ancestorProcessPaths.length > 0) {
       obj.AllowedAncestorProcessPaths = rule.ancestorProcessPaths;
     }
 
