@@ -11,13 +11,14 @@ export default defineConfig({
       ancestorSignatures: ["EQHXZ8M8AV:com.google.GoogleUpdater"],
       processPaths: [],
       ancestorProcessPaths: [],
+      enforceOnWriteOnly: true,
     },
   ],
   appProtections: [
     {
       appName: "Example App",
       bundleId: "com.example.app",
-      files: [
+      fileRules: [
         {
           paths: ["/opt/ur-mum"],
           signatures: ["37KMK6XFTT:*"],

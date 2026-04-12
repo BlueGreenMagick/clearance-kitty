@@ -18,7 +18,7 @@
 								<array>
 									<dict>
 										<key>ID</key>
-										<string>8fbdfb70-eda8-8ba4-873f-836a1aabb570</string>
+										<string>3c81d6a6-395f-892e-b9d9-35338d4c88df</string>
 										<key>ProtectedPathPrefix</key>
 										<string>/Users/*/Library/Application Support/Google</string>
 										<key>AllowedSignatures</key>
@@ -30,6 +30,8 @@
 										<array>
 											<string>EQHXZ8M8AV:com.google.GoogleUpdater</string>
 										</array>
+										<key>EnforceOnWriteOnly</key>
+										<true/>
 									</dict>
 									<dict>
 										<key>ID</key>
