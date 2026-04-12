@@ -5,6 +5,7 @@ export interface RawFAAPolicy {
   AllowedAncestorSignatures?: string[];
   AllowedProcessPaths?: string[];
   AllowedAncestorProcessPaths?: string[];
+  EnforceOnWriteOnly?: boolean;
 }
 
 export interface RawAppProtection {

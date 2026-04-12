@@ -41,6 +41,9 @@ function fileRuleToRawPolicies(rule: FileRule): RawFAAPolicy[] {
     if (rule.ancestorProcessPaths && rule.ancestorProcessPaths.length > 0) {
       obj.AllowedAncestorProcessPaths = rule.ancestorProcessPaths;
     }
+    if (rule.enforceOnWriteOnly !== undefined) {
+      obj.EnforceOnWriteOnly = rule.enforceOnWriteOnly;
+    }
 
     const id = deterministicUUID(obj);
     return { ID: id, ...obj } as RawFAAPolicy;
@@ -80,7 +83,12 @@ export function transformConfig(config: ClearanceKitConfig): RawClearanceKitConf
     }
 
     const id = deterministicUUID(appObj);
-    appProtections.push({ ID: id, AppName: protection.appName, BundleID: protection.bundleId, RuleIDs: ruleIds });
+    appProtections.push({
+      ID: id,
+      AppName: protection.appName,
+      BundleID: protection.bundleId,
+      RuleIDs: ruleIds,
+    });
   }
 
   // jailRules
@@ -93,7 +101,12 @@ export function transformConfig(config: ClearanceKitConfig): RawClearanceKitConf
       obj.AllowedPathPrefixes = rule.paths;
     }
     const id = deterministicUUID(obj);
-    jailRules.push({ ID: id, Name: rule.name, JailedSignature: rule.signature, AllowedPathPrefixes: rule.paths });
+    jailRules.push({
+      ID: id,
+      Name: rule.name,
+      JailedSignature: rule.signature,
+      AllowedPathPrefixes: rule.paths,
+    });
   }
 
   // globalAllowlist

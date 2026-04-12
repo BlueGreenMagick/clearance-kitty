@@ -15,6 +15,12 @@ export interface FileRule {
   processPaths?: string[];
   // AllowedAncestorProcessPaths
   ancestorProcessPaths?: string[];
+  /**
+   * default: false
+   *
+   * When true, the rule only fires for write operations (rename, unlink, create, truncate)
+   */
+  enforceOnWriteOnly?: boolean;
 }
 
 /** A named grouping of FAAPolicy rules shown in the clearancekit GUI under "App Protections → Managed". */
