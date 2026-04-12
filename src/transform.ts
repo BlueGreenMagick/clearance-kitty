@@ -1,5 +1,4 @@
 import { createHash } from "node:crypto";
-import type { ClearanceKitConfig, FileRule } from "./types.js";
 import type {
   RawAppProtection,
   RawClearanceKitConfig,
@@ -7,6 +6,7 @@ import type {
   RawGlobalAllowlistEntry,
   RawJailRule,
 } from "./internal-types.js";
+import type { ClearanceKitConfig, FileRule } from "./types.js";
 
 function deterministicUUID(obj: Record<string, unknown>): string {
   const sortedKeys = Object.keys(obj).sort();

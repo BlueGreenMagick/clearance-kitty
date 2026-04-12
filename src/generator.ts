@@ -1,7 +1,7 @@
 import { randomUUID } from "node:crypto";
-import type { ClearanceKitConfig } from "./types.js";
 import { type PlistObject, plistDocument } from "./plist.js";
 import { transformConfig } from "./transform.js";
+import type { ClearanceKitConfig } from "./types.js";
 
 export function generatePlist(config: ClearanceKitConfig): string {
   const outerUuid = process.env.TEST_CLEARANCEKITTY_UUID ?? randomUUID();
