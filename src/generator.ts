@@ -1,14 +1,19 @@
-import { randomUUID } from "node:crypto";
 import { type PlistObject, plistDocument } from "./plist.js";
 import { transformConfig } from "./transform.js";
 import type { ClearanceKitConfig } from "./types.js";
+import { deterministicUUID } from "./utils.js";
 
 export function generatePlist(config: ClearanceKitConfig): string {
-  const outerUuid = process.env.TEST_CLEARANCEKITTY_UUID ?? randomUUID();
-  const innerUuid = process.env.TEST_CLEARANCEKITTY_UUID ?? randomUUID();
-
   const { description, organization, displayName } = config;
   const settings = transformConfig(config);
+
+  const INNER_VERSION = 1;
+  const OUTER_VERSION = 1;
+  const innerUuid = deterministicUUID(settings as Record<string, unknown>, String(INNER_VERSION));
+  const outerUuid = deterministicUUID(
+    { innerUuid, description, displayName, organization },
+    String(OUTER_VERSION),
+  );
 
   return plistDocument((root) => {
     root.key("PayloadContent").array((arr) => {
@@ -33,7 +38,7 @@ export function generatePlist(config: ClearanceKitConfig): string {
           .key("PayloadUUID")
           .string(innerUuid)
           .key("PayloadVersion")
-          .integer(1);
+          .integer(INNER_VERSION);
       });
     });
 
@@ -53,6 +58,6 @@ export function generatePlist(config: ClearanceKitConfig): string {
       .key("PayloadUUID")
       .string(outerUuid)
       .key("PayloadVersion")
-      .integer(1);
+      .integer(OUTER_VERSION);
   });
 }

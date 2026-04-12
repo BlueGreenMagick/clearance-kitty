@@ -25,7 +25,7 @@
 			<key>PayloadType</key>
 			<string>com.apple.ManagedClient.preferences</string>
 			<key>PayloadUUID</key>
-			<string>00000000-0000-0000-0000-000000000000</string>
+			<string>32c5831c-f458-8227-9b75-9b2450a05128</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 		</dict>
@@ -43,7 +43,7 @@
 	<key>PayloadType</key>
 	<string>Configuration</string>
 	<key>PayloadUUID</key>
-	<string>00000000-0000-0000-0000-000000000000</string>
+	<string>456b2abb-5a69-80f6-bb12-b643384c132d</string>
 	<key>PayloadVersion</key>
 	<integer>1</integer>
 </dict>

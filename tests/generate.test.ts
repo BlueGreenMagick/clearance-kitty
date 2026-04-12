@@ -3,8 +3,6 @@ import { fileURLToPath } from "node:url";
 import { expect, it } from "vitest";
 import { generatePlist } from "../src/generator.js";
 
-process.env.TEST_CLEARANCEKITTY_UUID = "00000000-0000-0000-0000-000000000000";
-
 const fixturesDir = fileURLToPath(new URL("./fixtures", import.meta.url));
 
 const fixtures = readdirSync(fixturesDir).filter((f) => f.endsWith(".config.ts"));
