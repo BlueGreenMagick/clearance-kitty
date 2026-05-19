@@ -85,6 +85,22 @@
 										<key>TeamID</key>
 										<string>P8DQRXPVLP</string>
 									</dict>
+									<dict>
+										<key>ID</key>
+										<string>c605a2be-876f-8e4c-bc14-59ee5fd9a246</string>
+										<key>SigningID</key>
+										<string>com.apple.sudo</string>
+										<key>PlatformBinary</key>
+										<true/>
+									</dict>
+									<dict>
+										<key>ID</key>
+										<string>d6492687-206c-8399-b964-8e8566776d9a</string>
+										<key>PlatformBinary</key>
+										<true/>
+										<key>ProcessPath</key>
+										<string>/usr/bin/ssh</string>
+									</dict>
 								</array>
 							</dict>
 						</dict>
@@ -98,7 +114,7 @@
 			<key>PayloadType</key>
 			<string>com.apple.ManagedClient.preferences</string>
 			<key>PayloadUUID</key>
-			<string>2cca4d26-72e8-848e-bbdd-1ca0199fc63d</string>
+			<string>d69d649a-3341-8b2f-bc7f-08466fc609dc</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 		</dict>
@@ -116,7 +132,7 @@
 	<key>PayloadType</key>
 	<string>Configuration</string>
 	<key>PayloadUUID</key>
-	<string>143a328c-4120-82ac-8613-0b1feb800374</string>
+	<string>8bcf5973-a4c4-832b-baca-33d77ad8fdf0</string>
 	<key>PayloadVersion</key>
 	<integer>1</integer>
 </dict>

@@ -6,6 +6,7 @@ import type {
   RawJailRule,
 } from "./internal-types.js";
 import type { ClearanceKitConfig, FileRule } from "./types.js";
+import { logger } from "./logger.js";
 import { deterministicUUID } from "./utils.js";
 
 function fileRuleToRawPolicies(rule: FileRule): RawFAAPolicy[] {
@@ -93,9 +94,44 @@ export function transformConfig(config: ClearanceKitConfig): RawClearanceKitConf
 
   // globalAllowlist
   for (const entry of config.globalAllowlist ?? []) {
-    const obj = { SigningID: entry.signingId, TeamID: entry.teamId };
+    const hasSigningId = entry.signingId !== undefined && entry.signingId !== "";
+    const hasProcessPath = entry.processPath !== undefined && entry.processPath !== "";
+    const hasTeamId = entry.teamId !== undefined && entry.teamId !== "";
+
+    if (!hasSigningId && !hasProcessPath) {
+      logger.warn(
+        "GlobalAllowlist entry has neither SigningID nor ProcessPath — entry will have no effect",
+      );
+    }
+    if (entry.platformBinary && hasTeamId) {
+      logger.warn(
+        `GlobalAllowlist entry (${entry.signingId ?? entry.processPath}) has PlatformBinary=true but TeamID is set — TeamID should be empty for platform binaries`,
+      );
+    }
+
+    const obj: Record<string, unknown> = {
+      SigningID: entry.signingId,
+      TeamID: entry.teamId,
+    };
+    if (entry.platformBinary !== undefined) {
+      obj.PlatformBinary = entry.platformBinary;
+    }
+    if (entry.processPath !== undefined) {
+      obj.ProcessPath = entry.processPath;
+    }
     const id = deterministicUUID(obj);
-    globalAllowlist.push({ ID: id, SigningID: entry.signingId, TeamID: entry.teamId });
+    const raw: RawGlobalAllowlistEntry = {
+      ID: id,
+      SigningID: entry.signingId,
+      TeamID: entry.teamId,
+    };
+    if (entry.platformBinary !== undefined) {
+      raw.PlatformBinary = entry.platformBinary;
+    }
+    if (entry.processPath !== undefined) {
+      raw.ProcessPath = entry.processPath;
+    }
+    globalAllowlist.push(raw);
   }
 
   const result: RawClearanceKitConfig = {};

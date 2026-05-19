@@ -1,0 +1,2 @@
+GlobalAllowlist entry has neither SigningID nor ProcessPath — entry will have no effect
+GlobalAllowlist entry (com.apple.sudo) has PlatformBinary=true but TeamID is set — TeamID should be empty for platform binaries

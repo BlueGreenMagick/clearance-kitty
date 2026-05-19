@@ -41,5 +41,13 @@ export default defineConfig({
       signingId: "com.eset.oaeventd",
       teamId: "P8DQRXPVLP",
     },
+    {
+      signingId: "com.apple.sudo",
+      platformBinary: true,
+    },
+    {
+      processPath: "/usr/bin/ssh",
+      platformBinary: true,
+    },
   ],
 });

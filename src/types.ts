@@ -51,10 +51,17 @@ export interface JailRule {
   paths?: string[];
 }
 
-/** A global allowlist entry permitting a process to bypass FAAPolicy rules. */
+/**
+ * A global allowlist entry permitting a process to bypass FAAPolicy rules.
+ * If `platformBinary` is `true`, `teamId` should be empty
+ */
 export interface GlobalAllowlistEntry {
-  signingId: string;
-  teamId: string;
+  signingId?: string;
+  processPath?: string;
+  /** default: "" */
+  teamId?: string;
+  /** default: false */
+  platformBinary?: boolean;
 }
 
 /** Top-level clearance-kitty configuration. */

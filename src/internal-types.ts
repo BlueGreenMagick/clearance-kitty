@@ -24,8 +24,10 @@ export interface RawJailRule {
 
 export interface RawGlobalAllowlistEntry {
   ID: string;
-  SigningID: string;
-  TeamID: string;
+  SigningID?: string;
+  TeamID?: string;
+  PlatformBinary?: boolean;
+  ProcessPath?: string;
 }
 
 export interface RawClearanceKitConfig {

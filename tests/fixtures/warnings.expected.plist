@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>PayloadContent</key>
+			<dict>
+				<key>uk.craigbass.clearancekit</key>
+				<dict>
+					<key>Forced</key>
+					<array>
+						<dict>
+							<key>mcx_preference_settings</key>
+							<dict>
+								<key>GlobalAllowlist</key>
+								<array>
+									<dict>
+										<key>ID</key>
+										<string>ee69c19b-32f8-8f2d-8e9c-30a51861affc</string>
+										<key>TeamID</key>
+										<string>TEAMID123</string>
+									</dict>
+									<dict>
+										<key>ID</key>
+										<string>7459a677-27af-8d4f-8983-fe8400b12e66</string>
+										<key>SigningID</key>
+										<string>com.apple.sudo</string>
+										<key>TeamID</key>
+										<string>SHOULDBEEMPTY</string>
+										<key>PlatformBinary</key>
+										<true/>
+									</dict>
+								</array>
+							</dict>
+						</dict>
+					</array>
+				</dict>
+			</dict>
+			<key>PayloadDisplayName</key>
+			<string>clearancekit Policy</string>
+			<key>PayloadIdentifier</key>
+			<string>uk.craigbass.clearancekit.managed-policy.preferences</string>
+			<key>PayloadType</key>
+			<string>com.apple.ManagedClient.preferences</string>
+			<key>PayloadUUID</key>
+			<string>620fcf68-f16e-8ec1-8de0-94f3221ede67</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+		</dict>
+	</array>
+	<key>PayloadDescription</key>
+	<string>ClearanceKit managed policy</string>
+	<key>PayloadDisplayName</key>
+	<string>ClearanceKit Managed Policy</string>
+	<key>PayloadIdentifier</key>
+	<string>uk.craigbass.clearancekit.managed-policy</string>
+	<key>PayloadOrganization</key>
+	<string></string>
+	<key>PayloadScope</key>
+	<string>System</string>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>e977edd9-c0bd-807b-9f3f-4530dded8760</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+</dict>
+</plist>
